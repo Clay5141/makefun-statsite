@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>华数观察 · 中国国家统计概览</title>
+<link rel="stylesheet" href="css/site.css">
+</head>
+<body>
+<header class="site-head">
+  <div class="brand">
+    <div class="brand-name">华数观察</div>
+    <div class="brand-sub">中国国家统计概览 · 人口 · 经济 · 民生 —— 数字注明来源与年份，可查可比</div>
+  </div>
+  <nav class="main-nav">
+    <a href="index.html" class="active">国家概览</a>
+    <a href="population.html">人口</a>
+    <a href="economy.html">经济</a>
+    <a href="society.html">社会民生</a>
+    <a href="data.html">历年数据表</a>
+  </nav>
+</header>
+<main>
+  <h1 class="page-title">国家概览仪表盘</h1>
+  <p class="page-lede">一眼看清中国的基本国情与最新年度数据。以下卡片为 2024 年数据（国家统计局《2024 年国民经济和社会发展统计公报》），把鼠标停在图上任意一点可读出该年数值。</p>
+
+  <section class="kpi-grid" id="kpi-grid" aria-label="关键指标"></section>
+
+  <section class="panel">
+    <h3 id="trend-title">十年趋势</h3>
+    <p class="panel-sub">切换指标查看 2015-2024 年走势，数据来源见页脚。</p>
+    <div class="controls">
+      <span class="btn-group" id="trend-switch" role="group" aria-label="趋势指标切换">
+        <button type="button" data-key="population" class="active">总人口</button>
+        <button type="button" data-key="gdp">GDP</button>
+        <button type="button" data-key="urbanization">城镇化率</button>
+        <button type="button" data-key="income">居民收入</button>
+      </span>
+    </div>
+    <div class="chart-wrap" id="trend-chart"></div>
+  </section>
+
+  <div class="two-col">
+    <section class="panel">
+      <h3>人口结构速览（2024 年末）</h3>
+      <p class="panel-sub">按年龄分组的人口构成，单位：万人。完整分析见<a href="population.html">人口页</a>。</p>
+      <div class="chart-wrap" id="age-donut"></div>
+    </section>
+    <section class="panel">
+      <h3>挑一年细看</h3>
+      <p class="panel-sub">拖动滑杆选择年份，下方读数随年份变化（2015-2024 年）。</p>
+      <div class="controls">
+        <label for="year-range">年份</label>
+        <input type="range" id="year-range" min="2015" max="2024" step="1" value="2024">
+        <span class="readout"><b id="year-readout">2024</b> 年</span>
+      </div>
+      <div class="fact-list" id="year-facts"></div>
+      <p class="panel-sub">想看全部年份并排比较，去<a href="data.html">历年数据表</a>，可按任意列排序。</p>
+    </section>
+  </div>
+</main>
+<footer class="site-foot">
+  数据来源：国家统计局《国民经济和社会发展统计公报》（2015-2024 年各年度）及各年度 GDP 初步核算公告；2024 年人均预期寿命为国家卫生健康委公布数。本站为独立整理与可视化作品，数字以官方发布为准。
+</footer>
+<script type="module" src="js/dashboard.js"></script>
+</body>
+</html>

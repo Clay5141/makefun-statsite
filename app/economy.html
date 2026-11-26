@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>经济 · 华数观察</title>
+<link rel="stylesheet" href="css/site.css">
+</head>
+<body>
+<header class="site-head">
+  <div class="brand">
+    <div class="brand-name">华数观察</div>
+    <div class="brand-sub">中国国家统计概览 · 人口 · 经济 · 民生 —— 数字注明来源与年份，可查可比</div>
+  </div>
+  <nav class="main-nav">
+    <a href="index.html">国家概览</a>
+    <a href="population.html">人口</a>
+    <a href="economy.html" class="active">经济</a>
+    <a href="society.html">社会民生</a>
+    <a href="data.html">历年数据表</a>
+  </nav>
+</header>
+<main>
+  <h1 class="page-title">经济：总量、增速与产业结构</h1>
+  <p class="page-lede">2024 年国内生产总值 1,349,084 亿元（初步核算），按不变价格计算比上年增长 5.0%。第三产业占 GDP 的 56.7%，是经济的第一大部门。</p>
+
+  <section class="panel">
+    <h3 id="eco-title">国内生产总值（万亿元）</h3>
+    <p class="panel-sub">在「总量 / 增速」之间切换：总量为各年初步核算数，增速为按不变价计算的实际增速。</p>
+    <div class="controls">
+      <span class="btn-group" id="eco-switch" role="group" aria-label="经济指标切换">
+        <button type="button" data-key="total" class="active">GDP 总量</button>
+        <button type="button" data-key="growth">GDP 增速</button>
+      </span>
+    </div>
+    <div class="chart-wrap" id="eco-chart"></div>
+  </section>
+
+  <div class="two-col">
+    <section class="panel">
+      <h3>三次产业构成（2024，亿元）</h3>
+      <p class="panel-sub">第一产业 91,414 · 第二产业 492,087 · 第三产业 765,583。</p>
+      <div class="chart-wrap" id="industry-donut"></div>
+    </section>
+    <section class="panel">
+      <h3>人均 GDP（2019-2024，元）</h3>
+      <p class="panel-sub">2024 年人均 GDP 95,749 元，比上年名义增长约 7.2%。</p>
+      <div class="chart-wrap" id="percap-chart"></div>
+    </section>
+  </div>
+
+  <section class="panel">
+    <h3>2024 年经济事实卡</h3>
+    <div class="fact-list">
+      <div class="fact"><div class="f-label">货物进出口总额</div><div class="f-value">438,468 <span class="unit">亿元</span></div><div class="f-label">比上年增长 5.0%</div></div>
+      <div class="fact"><div class="f-label">其中：出口</div><div class="f-value">254,545 <span class="unit">亿元</span></div><div class="f-label">增长 7.1%</div></div>
+      <div class="fact"><div class="f-label">居民消费价格（CPI）</div><div class="f-value">+0.2 <span class="unit">%</span></div><div class="f-label">2024 年全年涨幅</div></div>
+      <div class="fact"><div class="f-label">城镇调查失业率均值</div><div class="f-value">5.1 <span class="unit">%</span></div><div class="f-label">2024 年全年平均</div></div>
+    </div>
+  </section>
+</main>
+<footer class="site-foot">
+  数据来源：国家统计局《2024 年国民经济和社会发展统计公报》、各年度 GDP 初步核算公告；GDP 总量为初步核算数，最终核实数以国家统计局后续公告为准。
+</footer>
+<script type="module" src="js/economy.js"></script>
+</body>
+</html>

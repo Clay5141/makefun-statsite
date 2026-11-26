@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>社会民生 · 华数观察</title>
+<link rel="stylesheet" href="css/site.css">
+</head>
+<body>
+<header class="site-head">
+  <div class="brand">
+    <div class="brand-name">华数观察</div>
+    <div class="brand-sub">中国国家统计概览 · 人口 · 经济 · 民生 —— 数字注明来源与年份，可查可比</div>
+  </div>
+  <nav class="main-nav">
+    <a href="index.html">国家概览</a>
+    <a href="population.html">人口</a>
+    <a href="economy.html">经济</a>
+    <a href="society.html" class="active">社会民生</a>
+    <a href="data.html">历年数据表</a>
+  </nav>
+</header>
+<main>
+  <h1 class="page-title">社会民生：收入、教育与医疗</h1>
+  <p class="page-lede">2024 年全国居民人均可支配收入 41,314 元，实际增长 5.1%；人均消费支出 28,227 元。居民人均预期寿命 2024 年提高到 79.0 岁。</p>
+
+  <section class="panel">
+    <h3>居民人均可支配收入（2015-2024，元）</h3>
+    <p class="panel-sub">十年间名义收入接近翻番。悬停任意点读数。</p>
+    <div class="chart-wrap" id="income-line"></div>
+  </section>
+
+  <section class="panel">
+    <h3>城乡收入对照（2024）</h3>
+    <div class="fact-list">
+      <div class="fact"><div class="f-label">城镇居民人均可支配收入</div><div class="f-value">54,188 <span class="unit">元</span></div><div class="f-label">名义增长 4.6%</div></div>
+      <div class="fact"><div class="f-label">农村居民人均可支配收入</div><div class="f-value">23,119 <span class="unit">元</span></div><div class="f-label">名义增长 6.6%</div></div>
+      <div class="fact"><div class="f-label">城乡收入比</div><div class="f-value">2.34</div><div class="f-label">比上年缩小 0.05</div></div>
+      <div class="fact"><div class="f-label">居民人均消费支出</div><div class="f-value">28,227 <span class="unit">元</span></div><div class="f-label">实际增长 5.1%</div></div>
+    </div>
+  </section>
+
+  <div class="two-col">
+    <section class="panel">
+      <h3>教育普及水平（2023）</h3>
+      <p class="panel-sub">来源：教育部《2023 年全国教育事业发展统计公报》。</p>
+      <div class="fact-list" id="edu-facts" style="grid-template-columns:1fr;"></div>
+    </section>
+    <section class="panel">
+      <h3>医疗卫生资源（2023）</h3>
+      <p class="panel-sub">来源：国家卫生健康委《2023 年我国卫生健康事业发展统计公报》。</p>
+      <div class="fact-list" id="health-facts" style="grid-template-columns:1fr;"></div>
+    </section>
+  </div>
+</main>
+<footer class="site-foot">
+  数据来源：国家统计局《2024 年国民经济和社会发展统计公报》；教育部《2023 年全国教育事业发展统计公报》；国家卫生健康委《2023 年我国卫生健康事业发展统计公报》及 2024 年人均预期寿命公布数。
+</footer>
+<script type="module" src="js/society.js"></script>
+</body>
+</html>

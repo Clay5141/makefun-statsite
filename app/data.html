@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>历年数据表 · 华数观察</title>
+<link rel="stylesheet" href="css/site.css">
+</head>
+<body>
+<header class="site-head">
+  <div class="brand">
+    <div class="brand-name">华数观察</div>
+    <div class="brand-sub">中国国家统计概览 · 人口 · 经济 · 民生 —— 数字注明来源与年份，可查可比</div>
+  </div>
+  <nav class="main-nav">
+    <a href="index.html">国家概览</a>
+    <a href="population.html">人口</a>
+    <a href="economy.html">经济</a>
+    <a href="society.html">社会民生</a>
+    <a href="data.html" class="active">历年数据表</a>
+  </nav>
+</header>
+<main>
+  <h1 class="page-title">历年数据表（2015-2024）</h1>
+  <p class="page-lede">用下拉框切换指标，点任意表头按该列升序 / 降序排序；表下方的图会随指标同步切换。全部数字与各板块页同源同口径。</p>
+
+  <section class="panel">
+    <div class="controls">
+      <label for="series-select">指标</label>
+      <select id="series-select">
+        <option value="population">年末总人口（万人）</option>
+        <option value="gdp">国内生产总值（万亿元）</option>
+        <option value="growth">GDP 实际增速（%）</option>
+        <option value="urbanization">城镇化率（%）</option>
+        <option value="income">居民人均可支配收入（元）</option>
+      </select>
+      <span class="readout" id="table-summary"></span>
+    </div>
+    <div style="overflow-x:auto;">
+      <table class="data-table" id="data-table">
+        <thead><tr>
+          <th data-col="year">年份 <span class="arrow"></span></th>
+          <th data-col="value" id="value-head">数值 <span class="arrow"></span></th>
+          <th data-col="change">较上年变化 <span class="arrow"></span></th>
+        </tr></thead>
+        <tbody id="table-body"></tbody>
+      </table>
+    </div>
+  </section>
+
+  <section class="panel">
+    <h3 id="table-chart-title">指标走势</h3>
+    <div class="chart-wrap" id="table-chart"></div>
+  </section>
+</main>
+<footer class="site-foot">
+  数据来源：国家统计局历年《国民经济和社会发展统计公报》与 GDP 初步核算公告；「较上年变化」为本站按表中数值计算的差值，增速类指标的变化以百分点计。
+</footer>
+<script type="module" src="js/tables.js"></script>
+</body>
+</html>

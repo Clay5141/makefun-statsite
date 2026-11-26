@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>人口 · 华数观察</title>
+<link rel="stylesheet" href="css/site.css">
+</head>
+<body>
+<header class="site-head">
+  <div class="brand">
+    <div class="brand-name">华数观察</div>
+    <div class="brand-sub">中国国家统计概览 · 人口 · 经济 · 民生 —— 数字注明来源与年份，可查可比</div>
+  </div>
+  <nav class="main-nav">
+    <a href="index.html">国家概览</a>
+    <a href="population.html" class="active">人口</a>
+    <a href="economy.html">经济</a>
+    <a href="society.html">社会民生</a>
+    <a href="data.html">历年数据表</a>
+  </nav>
+</header>
+<main>
+  <h1 class="page-title">人口：总量、结构与城乡</h1>
+  <p class="page-lede">2024 年末全国人口 140,828 万人，全年出生 954 万人、死亡 1,093 万人，人口自然增长率为 -0.99‰。城镇常住人口 94,350 万人，城镇化率升至 67.00%。</p>
+
+  <section class="panel">
+    <h3>年末总人口（2015-2024，万人）</h3>
+    <p class="panel-sub">总人口在 2021 年见顶后连续三年小幅回落。悬停任意点读数。</p>
+    <div class="chart-wrap" id="pop-line"></div>
+  </section>
+
+  <div class="two-col">
+    <section class="panel">
+      <h3>年龄结构（2024 年末）</h3>
+      <p class="panel-sub">60 岁及以上人口占 22.0%，65 岁及以上占 15.6%。</p>
+      <div class="chart-wrap" id="age-donut"></div>
+    </section>
+    <section class="panel">
+      <h3>城乡构成（2024 年末）</h3>
+      <p class="panel-sub">城镇 94,350 万人 · 乡村 46,478 万人。</p>
+      <div class="chart-wrap" id="urban-donut"></div>
+    </section>
+  </div>
+
+  <section class="panel">
+    <h3>城镇化率（2015-2024，%）</h3>
+    <p class="panel-sub">十年提高近 11 个百分点，2020 年因第七次全国人口普查口径修订出现跳升。</p>
+    <div class="chart-wrap" id="urban-line"></div>
+  </section>
+
+  <section class="panel">
+    <h3>2024 年人口事实卡</h3>
+    <div class="fact-list" id="pop-facts"></div>
+  </section>
+</main>
+<footer class="site-foot">
+  数据来源：国家统计局《2024 年国民经济和社会发展统计公报》及历年公报；2020 年数据按第七次全国人口普查结果修订口径。
+</footer>
+<script type="module" src="js/population.js"></script>
+</body>
+</html>
